@@ -49,7 +49,5 @@ with appropriate port forwardings,
 alias xportrapids='ssh -N -L 8899:localhost:8899 shong@210.219.33.32 -p 7774'
 ```
 
->for the case of ..
->Internal Docker Container Port 8888 -> 8899 
-Then, the host 8899 port forwarding via ssh 8899
+>In my case, the Docker container's port 8888 is mapped to the host machine's port 8899, which is then forwarded to your local system using an SSH tunnel.
 
