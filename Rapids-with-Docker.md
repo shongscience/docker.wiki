@@ -1,9 +1,9 @@
 ## Nvidia Rapids Docker Images
 
-* rapidai/base:latest
+* rapidai/base:latest <br>
 https://hub.docker.com/r/rapidsai/base
 
-* rapidai/notebooks:latest
+* rapidai/notebooks:latest <br>
 https://hub.docker.com/r/rapidsai/notebooks
 
 
