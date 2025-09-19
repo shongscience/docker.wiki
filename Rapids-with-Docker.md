@@ -26,7 +26,7 @@ RUN pip install --no-cache-dir numpy scipy astropy
 
 ## Docker Build
 ```bash
-docker build -t my-rapids-test:latest .
+shong@spark00:~/work/build-docker/rapids$ docker build -t my-rapids-test:latest .
 ```
 ```bash
 shong@spark00:~/work/build-docker/rapids$ docker images
@@ -38,4 +38,18 @@ nvidia/cuda               12.3.2-base-ubuntu22.04   6d60897aa3d4   18 months ago
 hello-world               latest                    d2c94e258dcb   2 years ago      13.3kB
 ```
 
-## Run and Enjoy 
+## Run and Enjoy!
+
+```bash
+#!/bin/bash
+docker run -it -p 8899:8888 -h myrapids --name myrapids -v /home/shong/work/dockerworkdir/pytorch:/app --gpus all my-rapids-test:latest
+```
+with appropriate port forwardings, 
+```bash
+alias xportrapids='ssh -N -L 8899:localhost:8899 shong@210.219.33.32 -p 7774'
+```
+
+>for the case of ..
+>Internal Docker Container Port 8888 -> 8899 
+Then, the host 8899 port forwarding via ssh 8899
+
