@@ -46,7 +46,7 @@ docker run -it -p 8899:8888 -h myrapids --name myrapids -v /home/shong/work/dock
 ```
 with appropriate port forwardings, 
 ```bash
-alias xportrapids='ssh -N -L 8899:localhost:8899 shong@210.219.33.32 -p 7774'
+alias xportrapids='ssh -N -L 8899:localhost:8899 shong@210.219.??.?? -p 7774'
 ```
 
 >In my case, the Docker container's port 8888 is mapped to the host machine's port 8899, which is then forwarded to your local system using an SSH tunnel.
