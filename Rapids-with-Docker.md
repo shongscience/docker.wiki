@@ -51,3 +51,4 @@ alias xportrapids='ssh -N -L 8899:localhost:8899 shong@210.219.??.?? -p 7774'
 
 >In my case, the Docker container's port 8888 is mapped to the host machine's port 8899, which is then forwarded to your local system using an SSH tunnel.
 
+Quick tutorial: [https://github.com/shongscience/docker/blob/main/rapids/tutorial/notebooks/tutorial-test-cupy.ipynb](https://github.com/shongscience/docker/blob/main/rapids/tutorial/notebooks/tutorial-test-cupy.ipynb)
