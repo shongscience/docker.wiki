@@ -8,6 +8,7 @@ https://hub.docker.com/r/rapidsai/notebooks
 
 
 ## Dockerfile 
+* Check your `cuda` version first 
 ```shell
 # Start from the specified NVIDIA RAPIDS AI Notebooks image.
 # This image includes JupyterLab, all RAPIDS libraries, and many common data science tools.
@@ -22,8 +23,19 @@ RUN pip install --no-cache-dir numpy scipy astropy
 # Run the below if you try to use google cloud bucket
 #RUN pip install --no-cache-dir numpy scipy astropy fsspec gcsfs
 ```
-> Check your `cuda` version
 
 ## Docker Build
+```bash
+docker build -t my-rapids-test:latest .
+```
+```bash
+shong@spark00:~/work/build-docker/rapids$ docker images
+REPOSITORY                TAG                       IMAGE ID       CREATED          SIZE
+my-rapids-test            latest                    41148d243265   14 seconds ago   11.9GB
+rapidsai/notebooks        25.10a-cuda12.0-py3.11    5440d8c31c19   19 hours ago     11.8GB
+myptgpu/cuda-jupyterlab   2.0                       97a859a744ff   12 months ago    12.7GB
+nvidia/cuda               12.3.2-base-ubuntu22.04   6d60897aa3d4   18 months ago    243MB
+hello-world               latest                    d2c94e258dcb   2 years ago      13.3kB
+```
 
 ## Run and Enjoy 
