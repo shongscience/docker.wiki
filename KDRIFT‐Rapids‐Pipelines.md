@@ -13,7 +13,7 @@ We developed a high-speed image reduction pipeline using Graphics Processing Uni
 
 ## Basic Settings 
 
-* RapidsAI Docker: [install instruction](https://github.com/shongscience/docker/wiki/Rapids-with-Docker)
+* RapidsAI Docker: [install instructions](https://github.com/shongscience/docker/wiki/Rapids-with-Docker)
 * Astropy + CuPy
 
 ## Basic Pipelines
