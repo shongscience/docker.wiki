@@ -22,6 +22,7 @@ RUN pip install --no-cache-dir numpy scipy astropy
 # Run the below if you try to use google cloud bucket
 #RUN pip install --no-cache-dir numpy scipy astropy fsspec gcsfs
 ```
+> Check your `cuda` version
 
 ## Docker Build
 
