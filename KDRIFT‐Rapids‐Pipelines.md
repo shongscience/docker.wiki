@@ -4,7 +4,7 @@
 
 ## Previous Works
 
-A GPU-accelerated image reduction pipeline
+### A GPU-accelerated image reduction pipeline
 
 https://academic.oup.com/pasj/article/73/1/14/5918309
 
