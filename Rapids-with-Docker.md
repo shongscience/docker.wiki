@@ -8,7 +8,7 @@ https://hub.docker.com/r/rapidsai/notebooks
 
 
 ## Dockerfile 
-```bash
+```shell
 # Start from the specified NVIDIA RAPIDS AI Notebooks image.
 # This image includes JupyterLab, all RAPIDS libraries, and many common data science tools.
 FROM rapidsai/notebooks:25.10a-cuda12.0-py3.11
