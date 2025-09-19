@@ -11,4 +11,10 @@ We developed a high-speed image reduction pipeline using Graphics Processing Uni
 
 # KDRIFT Rapids Pipelines
 
-## Astropy + CuPy
+## Basic Settings 
+
+* RapidsAI Docker: [install instruction](https://github.com/shongscience/docker/wiki/Rapids-with-Docker)
+* Astropy + CuPy
+
+## Basic Pipelines
+
