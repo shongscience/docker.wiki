@@ -42,7 +42,7 @@ hello-world               latest                    d2c94e258dcb   2 years ago  
 
 ```bash
 #!/bin/bash
-docker run -it -p 8899:8888 -h myrapids --name myrapids -v /home/shong/work/dockerworkdir/pytorch:/app --gpus all my-rapids-test:latest
+docker run -it -p 8899:8888 -h myrapids --name myrapids -v /home/shong/work/dockerworkdir/rapids:/app --gpus all my-rapids-test:latest
 ```
 with appropriate port forwardings, 
 ```bash
