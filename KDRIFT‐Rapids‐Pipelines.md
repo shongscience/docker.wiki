@@ -9,4 +9,6 @@ We developed a high-speed image reduction pipeline using Graphics Processing Uni
 ![schema-astro-cupy](https://github.com/shongscience/docker/blob/main/misc/images/schema-astropy-cupy-gpu.png)
 
 
-# Astropy + CuPy
+# KDRIFT Rapids Pipelines
+
+## Astropy + CuPy
